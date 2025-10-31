@@ -1,16 +1,76 @@
-# React + Vite
+# 🚀 Caelum Cloud Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Portfolio Banner](https://img.shields.io/badge/Portfolio-Live-blueviolet?style=flat-square)
 
-Currently, two official plugins are available:
+## 🌐 Modern Web Portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Author:** Caelum Cloud  
+**Tech Stack:** React + Tailwind CSS  
+**Focus:** Web Development & Cybersecurity
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> **⚡ About:**  
+> Welcome to my personal portfolio! This site showcases my journey as a web developer and cybersecurity enthusiast, blending creative design with robust security practices. Built with React and styled using Tailwind CSS, it’s fast, responsive, and a joy to explore.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎨 Features
+
+- Sleek, responsive design with Tailwind CSS
+- Dark/light mode toggle for personalized viewing
+- Interactive sections: About, Skills, Projects, Contact
+- Showcases web development and penetration testing projects
+- Smooth animations and cosmic-themed visuals
+
+---
+
+## 🛠️ Tech Stack
+
+- **React** – Lightning-fast UI and component architecture
+- **Tailwind CSS** – Utility-first styling for rapid development
+- **Lucide Icons** – Crisp, modern iconography
+- **Custom Animations** – CSS keyframes for engaging effects
+
+---
+
+## 📂 Project Highlights
+
+- **Inventory Management System:** Streamlined inventory tracking with Django & Bootstrap
+- **Sentinels Gamified Platform:** Learn cybersecurity fundamentals through interactive gameplay
+- **CVE Exploits:** Ethical hacking tools and proof-of-concept scripts for real-world vulnerabilities
+
+---
+
+## 🚀 Getting Started
+
+Clone the repo and install dependencies:
+
+```bash
+git clone https://github.com/yourusername/portfolio.git
+cd portfolio
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🧑‍💻 For Developers & Recruiters
+
+Explore the code, check out my projects, and get in touch!  
+Whether you’re looking for a creative front-end developer or a security-minded problem solver, I’m always open to new opportunities and collaborations.
+
+---
+
+## 📝 License & Disclaimer
+
+This portfolio is for educational and professional showcase purposes.  
+All code and content are original unless otherwise credited.  
+Inspired by my cybersecurity projects—hack ethically, build creatively, and stay curious!
+
+---
